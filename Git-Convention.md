@@ -15,5 +15,32 @@
 <br />
 
 ## 📌 branch 구분
-✅`dev branch` : 개발용 branch  
-✅`main branch` : 정식 배포용 branch. dev에 이상 없으면 main으로 업데이트 할 예정  
+✅**dev** : **개발용 branch**  
+✅**main** : **정식 배포용 branch**. dev에 이상 없으면 main으로 업데이트  
+☑️feat/detailpage : 게시글 상세 페이지  
+☑️feat/editpage : 게시글 수정 페이지  
+☑️feat/etc : 기타  
+☑️feat/formpage : 게시글 작성 페이지  
+☑️feat/loginpage : 로그인 관련  
+☑️feat/mainpage : 메인 페이지  
+☑️feat/mypage : 마이 페이지  
+
+<br />
+
+## 📌Commit Convention
+EX. `[feat] 제품 목록 아코디언 UI 구현`
+
+- feat : 새 기능 추가
+- fix : 버그, 코드 수정
+- refactor : 리팩토링
+- style : 코드 수정 없이 포맷(;,  “” or ‘’ 등)만 변경하는 경우
+- design : CSS 등 UI 디자인 변경하는 경우
+- docs : 문서 수정 (README)
+- rename : 코드 수정 없이 파일, 폴더 명을 수정하거나 옮기기만 할 때
+- remove : 코드 수정 없이 파일 혹은 폴더를 제거할 때
+
+<br />
+
+## ⚠️주의사항
+**pull request 보낼 때 conflict 발생 시 로컬에서 해결하고 다시 PR 보낼 것**  
+

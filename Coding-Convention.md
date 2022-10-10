@@ -1,4 +1,3 @@
-## 📌Coding Convention
 - 폴더명 : `camelCase`
 - 파일명 : `camelCase`
 - 컴포넌트명 : `PascalCase`

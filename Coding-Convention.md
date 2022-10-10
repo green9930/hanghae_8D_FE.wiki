@@ -1,0 +1,11 @@
+## 📌Coding Convention
+- 폴더명 : `camelCase`
+- 파일명 : `camelCase`
+- 컴포넌트명 : `PascalCase`
+- 변수명 및 함수명 : `camelCase`
+- 함수 및 컴포넌트 선언은 화살표 함수를 사용한다.
+- 함수, 컴포넌트 이름은 명사형으로 작성한다.
+- quote : double quote로 통일한다.
+- element 만들 때 export문 위에 `defaultProps`를 지정한다. 
+- styled-components는 `defaultProps` 아래 + export문 위에 작성한다.
+- styled-components 태그는 이름 앞에 `St`를 붙여서 다른 컴포넌트와 구분한다.

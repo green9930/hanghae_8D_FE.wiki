@@ -19,4 +19,4 @@
 <br />
 
 ## 🗓️ 프로젝트 일정 정리 
-[📋일정 정리(Notion)](https://green9930.notion.site/_FE-7f90c047814043c7bf333f2eadd2fbd2)
+[📋일정 정리(Notion)](https://frost-class-aac.notion.site/_FE-4d53b86b869c41ab89c99599f997a2d5)

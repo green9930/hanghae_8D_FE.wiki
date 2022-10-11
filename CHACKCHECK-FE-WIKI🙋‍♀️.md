@@ -5,8 +5,8 @@
 | **<div align=center>배근아</div>** | <div align=center>`Frontend` `부리더`</div> | https://github.com/green9930 | 
 | **<div align=center>김단비</div>** | <div align=center>`Frontend`</div> | https://github.com/Danbee-Kim| 
 | **<div align=center>홍창형</div>** | <div align=center>`Backend` `리더`</div> | https://github.com/pnci1029| 
-| **<div align=center>김병준</div>** | <div align=center>`Backend`</div> | https://github.com/pwoogi| 
-| **<div align=center>박현욱</div>** | <div align=center>`Backend`</div> | https://github.com/kbjun2686| 
+| **<div align=center>김병준</div>** | <div align=center>`Backend`</div> | https://github.com/kbjun2686| 
+| **<div align=center>박현욱</div>** | <div align=center>`Backend`</div> | https://github.com/pwoogi| 
 | **<div align=center>박연아</div>** | <div align=center>`Designer`</div> | | 
  
 <br />
